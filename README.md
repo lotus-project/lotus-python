@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/lotus-logo.webp" alt="Lotus Project logo" width="170" />
+<img src="https://raw.githubusercontent.com/lotus-project/lotus-python/d76456dcef03a4a784c1a27b0cc928109b32d37b/assets/lotus-logo.webp" alt="Lotus Project logo" width="170" />
 
 # Lotus Project
 
@@ -35,27 +35,20 @@ rural development data.
 
 ## Getting started
 
-Requires **Python 3.11 or later**. Install from this GitHub repository:
+Requires **Python 3.11 or later**. Install from [PyPI](https://pypi.org/project/lotus-project-sdk/):
 
 ```bash
-python -m pip install 'git+https://github.com/lotus-project/lotus-python.git'
+python -m pip install lotus-project-sdk
 ```
 
-Or clone and install from source:
+The package distribution is named `lotus-project-sdk`; import it as `lotus_sdk`.
+
+To develop from source, clone the repository and install locally:
 
 ```bash
 git clone https://github.com/lotus-project/lotus-python.git
 cd lotus-python
 python -m pip install .
-```
-
-The package distribution is named `lotus-project-sdk`; import it as `lotus_sdk`.
-The GitHub instructions work before a PyPI release is available. Once the
-approved release appears on [PyPI](https://pypi.org/pypi/lotus-project-sdk/json),
-you can also install the published package with:
-
-```bash
-python -m pip install lotus-project-sdk
 ```
 
 ## A first reading

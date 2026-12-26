@@ -65,7 +65,7 @@ class UrllibTransport:
             method="GET",
             headers={
                 "Accept": "application/json",
-                "User-Agent": "lotus-project-sdk/0.1.0",
+                "User-Agent": "lotus-project-sdk/0.1.1",
             },
         )
         try:

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "lotus-project-sdk"
-version = "0.1.0"
+version = "0.1.1"
 description = "Official Lotus Project Python SDK for typed, read-only access to the Rural Prosperity Map public API"
 readme = "README.md"
 requires-python = ">=3.11"
