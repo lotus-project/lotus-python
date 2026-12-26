@@ -1,0 +1,67 @@
+"""Lotus Project's public, read-only Python data client."""
+
+from .client import (
+    BASE_URL,
+    MCP_URL,
+    OPENAPI_URL,
+    LotusClient,
+    Transport,
+    UrllibTransport,
+)
+from .errors import (
+    LotusError,
+    LotusHTTPError,
+    LotusInputError,
+    LotusNotFound,
+    LotusProtocolError,
+    LotusTransportError,
+)
+from .models import (
+    INDICATOR_KEYS,
+    BilingualText,
+    Commune,
+    Directory,
+    Edition,
+    Indicator,
+    IndicatorKey,
+    Number,
+    PlaceRecord,
+    PlaceReference,
+    Province,
+    Reading,
+    Snapshot,
+    SnapshotPlace,
+    Source,
+)
+
+__version__ = "0.1.0"
+__all__ = [
+    "BASE_URL",
+    "MCP_URL",
+    "OPENAPI_URL",
+    "INDICATOR_KEYS",
+    "LotusClient",
+    "Transport",
+    "UrllibTransport",
+    "LotusError",
+    "LotusHTTPError",
+    "LotusInputError",
+    "LotusNotFound",
+    "LotusProtocolError",
+    "LotusTransportError",
+    "BilingualText",
+    "Commune",
+    "Directory",
+    "Edition",
+    "Indicator",
+    "IndicatorKey",
+    "Number",
+    "PlaceRecord",
+    "PlaceReference",
+    "Province",
+    "Reading",
+    "Snapshot",
+    "SnapshotPlace",
+    "Source",
+    "__version__",
+]

@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lotus-project-sdk"
+version = "0.1.0"
+description = "Typed, read-only Python client for the Lotus Rural Prosperity Map public API"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Lotus Project"}]
+keywords = ["vietnam", "rural-development", "open-data", "analytics", "lotus-project"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://www.lotus-project.org/"
+Repository = "https://github.com/lotus-project/lotus-python"
+Documentation = "https://analytics.lotus-project.org/data"
+OpenAPI = "https://analytics.lotus-project.org/api/v1/openapi.json"
+Issues = "https://github.com/lotus-project/lotus-python/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+lotus_sdk = ["py.typed"]
