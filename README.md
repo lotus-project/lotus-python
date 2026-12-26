@@ -2,7 +2,9 @@
 
 <img src="assets/lotus-logo.webp" alt="Lotus Project logo" width="170" />
 
-# Lotus · Python SDK
+# Lotus Project
+
+**Python SDK**
 
 **Explore rural Vietnam with trusted, openly attributed data.**
 
@@ -17,7 +19,7 @@
 
 ---
 
-The official Lotus Project Python client for the **Lotus Rural Prosperity Map**
+The official Lotus Project Python SDK for the **Lotus Rural Prosperity Map**
 public data API. Access the published province, city, commune and ward indicators
 for Vietnam with bilingual names, measurement units, periods and original sources.
 Designed for researchers, NGOs, application developers and anyone working with
