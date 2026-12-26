@@ -48,8 +48,13 @@ python -m pip install .
 ```
 
 The package distribution is named `lotus-project-sdk`; import it as `lotus_sdk`.
-**This SDK has not been published to PyPI.** The instructions above install from
-source without relying on a PyPI package of that name.
+The GitHub instructions work before a PyPI release is available. Once the
+approved release appears on [PyPI](https://pypi.org/pypi/lotus-project-sdk/json),
+you can also install the published package with:
+
+```bash
+python -m pip install lotus-project-sdk
+```
 
 ## A first reading
 

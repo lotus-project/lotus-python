@@ -2,3 +2,4 @@ include README.md LICENSE
 recursive-include assets *.webp *.md
 recursive-include examples *.py
 recursive-include tests *.py
+include PUBLISHING.md
